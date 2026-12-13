@@ -190,12 +190,12 @@ Kolom hasil diisi dengan tangkapan layar dari keluaran terminal dan gambar rute.
 
 | No | Contoh Tes | Hasil |
 |----|------------|-------|
-| 1 | Open Tour, Backtracking + Warnsdorff, kotak awal x=0 y=0 | screenshot |
-| 2 | Open Tour, Backtracking + Warnsdorff, kotak awal x=3 y=4 | screenshot |
-| 3 | Open Tour, Backtracking + Warnsdorff, kotak awal x=7 y=7 | screenshot |
-| 4 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=0 y=0 | screenshot |
-| 5 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=3 y=4 | screenshot |
-| 6 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=7 y=7 | screenshot |
+| 1 | Open Tour, Backtracking + Warnsdorff, kotak awal x=0 y=0 | ![](assets/testcase_1.png) |
+| 2 | Open Tour, Backtracking + Warnsdorff, kotak awal x=3 y=4 | ![](assets/testcase_2.png) |
+| 3 | Open Tour, Backtracking + Warnsdorff, kotak awal x=7 y=7 | ![](assets/testcase_3.png) |
+| 4 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=0 y=0 | ![](assets/testcase_4.png) |
+| 5 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=3 y=4 | ![](assets/testcase_5.png) |
+| 6 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=7 y=7 | ![](assets/testcase_6.png) |
 | 7 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=2 y=5 | screenshot |
 | 8 | Open Tour, Backtracking Murni, kotak awal x=0 y=0 | screenshot |
 | 9 | Closed Tour, Backtracking Murni, kotak awal x=0 y=0 | screenshot |
