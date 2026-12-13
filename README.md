@@ -1,8 +1,14 @@
 # The Knight's Tour 8 x 8
 
-Tugas Praktikum Teori Graf EF234304, Teknik Informatika ITS.
+Tugas Praktikum Teori Graf, Teknik Informatika ITS.
 
-Program ini menyelesaikan masalah The Knight's Tour pada papan catur 8 x 8 dalam dua mode, yaitu Open Tour dan Closed Tour, dengan dua pilihan algoritma, yaitu Backtracking Murni dan Backtracking + Heuristik Warnsdorff. Hasilnya ditampilkan sebagai rute perjalanan kuda lengkap dengan nomor urut langkahnya.
+Kelompok : 5
+Kelas    : Teori Graf (A)
+
+Anggota:
+- Anang Ardhiansyah - 5025251118
+- Made Joshua Ama Ede - 5025251150
+- Wanhardo Jawak - 5025251155
 
 ---
 
@@ -196,12 +202,12 @@ Kolom hasil diisi dengan tangkapan layar dari keluaran terminal dan gambar rute.
 | 4 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=0 y=0 | ![](assets/testcase_4.png) |
 | 5 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=3 y=4 | ![](assets/testcase_5.png) |
 | 6 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=7 y=7 | ![](assets/testcase_6.png) |
-| 7 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=2 y=5 | screenshot |
-| 8 | Open Tour, Backtracking Murni, kotak awal x=0 y=0 | screenshot |
-| 9 | Closed Tour, Backtracking Murni, kotak awal x=0 y=0 | screenshot |
-| 10 | Input koordinat di luar rentang, misalnya X diisi 8 | screenshot |
-| 11 | Input koordinat bukan angka, misalnya X diisi a | screenshot |
-| 12 | Pilihan mode atau algoritma tidak valid, misalnya mengetik 3 | screenshot |
+| 7 | Closed Tour, Backtracking + Warnsdorff, kotak awal x=2 y=5 | ![](assets/tc_7.png) |
+| 8 | Open Tour, Backtracking Murni, kotak awal x=0 y=0 | ![](assets/tc_8.png) |
+| 9 | Closed Tour, Backtracking Murni, kotak awal x=0 y=0 | ![](assets/tc_9.png) |
+| 10 | Input koordinat di luar rentang, misalnya X diisi 8 | ![](assets/tc_10.png) |
+| 11 | Input koordinat bukan angka, misalnya X diisi a | ![](assets/tc_11.png) |
+| 12 | Pilihan mode atau algoritma tidak valid, misalnya mengetik 3 | ![](assets/tc_12.png) |
 
 ---
 
@@ -213,7 +219,7 @@ Program membutuhkan Python 3.8 atau lebih baru, library matplotlib, dan lingkung
 
 Versi Python bisa dicek dengan menjalankan perintah berikut di terminal.
 
-python --version
+```python --version```
 
 Pada Linux dan macOS, bila perintah itu tidak ditemukan atau menunjukkan Python 2, gunakan python3.
 
@@ -225,36 +231,38 @@ Unduh atau clone repositori ini, lalu masuk ke folder yang berisi knight_final.p
 
 Buka Command Prompt atau PowerShell di folder program, lalu jalankan dua perintah berikut.
 
+```
 pip install matplotlib
 python knight_final.py
+```
 
 Bila perintah python tidak dikenali, coba py knight_final.py.
 
 ### 5.4 Linux
 
 Buka terminal di folder program, lalu jalankan dua perintah berikut.
-
+```
 pip3 install matplotlib
 python3 knight_final.py
-
+```
 Bila jendela gambar tidak muncul, pasang tkinter. Pada Ubuntu atau Debian perintahnya sebagai berikut.
 
-sudo apt install python3-tk
+```sudo apt install python3-tk```
 
 Bila pip menolak memasang paket secara global, gunakan virtual environment dengan perintah berikut.
-
+```
 python3 -m venv venv
 source venv/bin/activate
 pip install matplotlib
 python knight_final.py
-
+```
 ### 5.5 macOS
 
 Buka Terminal di folder program, lalu jalankan dua perintah berikut.
-
+```
 pip3 install matplotlib
 python3 knight_final.py
-
+```
 ### 5.6 Panduan Penggunaan
 
 Setelah program berjalan, masukkan koordinat X awal dari 0 sampai 7, dihitung dari kiri, lalu koordinat Y awal dari 0 sampai 7, dihitung dari bawah. Selanjutnya pilih mode tour dengan mengetik 1 untuk Open Tour atau 2 untuk Closed Tour, kemudian pilih algoritma dengan mengetik 1 untuk Backtracking Murni atau 2 untuk Backtracking + Heuristik Warnsdorff's Rule.
