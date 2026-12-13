@@ -2,7 +2,7 @@
 
 Tugas Praktikum Teori Graf, Teknik Informatika ITS.
 
-Kelompok : 5
+Kelompok : 5 <br>
 Kelas    : Teori Graf (A)
 
 Anggota:
